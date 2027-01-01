@@ -11,31 +11,23 @@ rust-version = "1.75"
 keywords = ["ui", "gui", "canvas", "editor", "node-graph"]
 categories = ["gui", "game-development"]
 
-# Standalone package — not a member of the Blinc workspace. Lives under
-# `/packages/` which is gitignored and workspace-excluded. Mirrors the
-# `blinc_gltf` / `blinc_skeleton` / `blinc_input` pattern: pinned `git`
-# deps on the Blinc upstream that consumers can override via a
-# workspace `[patch]` table when developing against a local Blinc
-# checkout. Bump these revs in lockstep with the Blinc repo's `main`.
+# Standalone package, not a member of the Blinc workspace. The Blinc crates
+# come from crates.io.
 
 [lib]
 crate-type = ["lib"]
 
 [dependencies]
-# Pinned `git` deps on the Blinc upstream. Cargo doesn't allow `path`
-# alongside `git` in the same entry, so consumers wanting to develop
-# this crate against a local Blinc checkout should add a `[patch]`
-# table in their workspace `Cargo.toml`:
+# To build against a local Blinc checkout, add a `[patch.crates-io]` table
+# to the workspace `Cargo.toml`:
 #
-#     [patch."https://github.com/project-blinc/Blinc.git"]
+#     [patch.crates-io]
 #     blinc_core = { path = "crates/blinc_core" }
 #     blinc_layout = { path = "crates/blinc_layout" }
 #     blinc_gpu = { path = "crates/blinc_gpu" }
-#
-# The Blinc workspace itself does this in its root Cargo.toml.
-blinc_core = { git = "https://github.com/project-blinc/Blinc.git", rev = "4a07e5cd484aabd9b44da7df1934b5699a321548" }
-blinc_layout = { git = "https://github.com/project-blinc/Blinc.git", rev = "4a07e5cd484aabd9b44da7df1934b5699a321548" }
-blinc_gpu = { git = "https://github.com/project-blinc/Blinc.git", rev = "4a07e5cd484aabd9b44da7df1934b5699a321548" }
+blinc_core = "0.7"
+blinc_layout = "0.7"
+blinc_gpu = "0.7"
 
 # Versions inlined (no workspace inheritance — this crate isn't a
 # Blinc workspace member). Keep in sync with the Blinc workspace
