@@ -33,9 +33,9 @@ crate-type = ["lib"]
 #     blinc_gpu = { path = "crates/blinc_gpu" }
 #
 # The Blinc workspace itself does this in its root Cargo.toml.
-blinc_core = { git = "https://github.com/project-blinc/Blinc.git", rev = "469e9e556a7b4eb8b9e68f9392a131e823889d36" }
-blinc_layout = { git = "https://github.com/project-blinc/Blinc.git", rev = "469e9e556a7b4eb8b9e68f9392a131e823889d36" }
-blinc_gpu = { git = "https://github.com/project-blinc/Blinc.git", rev = "469e9e556a7b4eb8b9e68f9392a131e823889d36" }
+blinc_core = { git = "https://github.com/project-blinc/Blinc.git", rev = "4a07e5cd484aabd9b44da7df1934b5699a321548" }
+blinc_layout = { git = "https://github.com/project-blinc/Blinc.git", rev = "4a07e5cd484aabd9b44da7df1934b5699a321548" }
+blinc_gpu = { git = "https://github.com/project-blinc/Blinc.git", rev = "4a07e5cd484aabd9b44da7df1934b5699a321548" }
 
 # Versions inlined (no workspace inheritance — this crate isn't a
 # Blinc workspace member). Keep in sync with the Blinc workspace
