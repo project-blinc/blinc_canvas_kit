@@ -143,7 +143,7 @@ cold.
 ## Non-goals
 
 - **Node-graph editor widgets** (bezier connectors, port matching,
-  auto-layout). That's the job of a `blinc_node_editor` crate if
+  auto-layout). That's the job of a `blinc_node_graph` crate if
   it ever gets built.
 - **ECS-style scene layering** (tags, queries, systems). SceneKit3D
   is a viewer primitive, not an engine.
