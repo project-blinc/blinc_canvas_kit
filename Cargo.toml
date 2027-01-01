@@ -41,7 +41,7 @@ blinc_gpu = { git = "https://github.com/project-blinc/Blinc.git", rev = "469e9e5
 # Blinc workspace member). Keep in sync with the Blinc workspace
 # `Cargo.toml` to avoid version-drift between Blinc internals and
 # consumers when both end up in the same dep graph.
-wgpu = "=26.0.1"
+wgpu = "30"
 bytemuck = { version = "1.14", features = ["derive"] }
 image = { version = "0.25", default-features = false, features = ["png", "hdr"] }
 
